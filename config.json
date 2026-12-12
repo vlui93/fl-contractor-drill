@@ -1,7 +1,7 @@
 {
   "liveUrl": "https://vlui93.github.io/fl-contractor-drill/",
-  "eventEndpoint": "",
+  "eventEndpoint": "https://script.google.com/macros/s/AKfycbyAmxMy9y6O8yajomCGn4-OLuQzgApow-6ouWoJgigmLcXgpb2Sr6md1oswgQ0qCcDv/exec",
   "affiliateUrl": "",
-  "feedbackFormUrl": "",
-  "goatcounterCode": ""
+  "feedbackFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLScG5kmcmS6P0dCtXUR2FexXIIAeTL0LypUJRBk2pkUYreUNGA/viewform",
+  "goatcounterCode": "fl-contractor-drill"
 }

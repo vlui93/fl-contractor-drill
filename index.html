@@ -108,7 +108,7 @@
 
     <div class="card">
       <h2 style="margin-top:0">Spot an error?</h2>
-      <p>Accuracy is the whole point of this drill. If an answer looks wrong, reply to the welcome email or <a id="feedbackLink" href="#" target="_blank" rel="noopener">tell me here</a>. Every correction gets logged and fixed.</p>
+      <p>Accuracy is the whole point of this drill. If an answer looks wrong, reply to the welcome email or <a id="feedbackLink" href="https://docs.google.com/forms/d/e/1FAIpQLScG5kmcmS6P0dCtXUR2FexXIIAeTL0LypUJRBk2pkUYreUNGA/viewform" target="_blank" rel="noopener">tell me here</a>. Every correction gets logged and fixed.</p>
     </div>
   </section>
 
@@ -121,7 +121,7 @@
 // ---- Config: fill these in before launch ----
 const CONFIG = {
   // Google Apps Script web app URL that appends rows to a Sheet (see LAUNCH.md). Leave blank to disable.
-  eventEndpoint: "",
+  eventEndpoint: "https://script.google.com/macros/s/AKfycbyAmxMy9y6O8yajomCGn4-OLuQzgApow-6ouWoJgigmLcXgpb2Sr6md1oswgQ0qCcDv/exec",
 };
 
 const BASE = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0489/Sections/";
@@ -301,6 +301,6 @@ $("emailForm").onsubmit = (e) => {
 };
 </script>
 <!-- GoatCounter (free, cookie-free analytics). Replace YOURCODE after signing up, see LAUNCH.md -->
-<!-- GoatCounter not configured -->
+<script data-goatcounter="https://fl-contractor-drill.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
