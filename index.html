@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Florida Contractor Exam Practice: Chapter 489 Lookup Drill (2026 Statutes)</title>
+<meta name="description" content="20 timed practice questions on Florida Statutes Chapter 489 for the Florida contractor Business and Finance exam. Every answer cites the exact section of the 2026 Florida Statutes. Free, no sign-up.">
+<link rel="canonical" href="https://vlui93.github.io/fl-contractor-drill/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Florida Statutes Chapter 489 lookup drill",
+  "about": "Florida contractor licensing exam, Business and Finance, Chapter 489 Part I",
+  "educationalLevel": "Professional licensing exam preparation",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-12-11",
+  "citation": "2026 Florida Statutes, Chapter 489 Part I, Florida Legislature (leg.state.fl.us)"
+}
+</script>
+<style>
+  :root { --ink:#17202a; --muted:#5d6670; --line:#dde1e5; --bg:#f6f7f8; --card:#fff; --accent:#0b5e8e; --good:#1e7a46; --bad:#b03a2e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  .wrap { max-width:720px; margin:0 auto; padding:28px 18px 64px; }
+  h1 { font-size:1.55rem; line-height:1.25; margin:0 0 8px; }
+  h2 { font-size:1.1rem; margin:28px 0 8px; }
+  p { margin:0 0 12px; }
+  .muted { color:var(--muted); font-size:.92rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:20px; margin:16px 0; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; border:0; border-radius:8px; padding:12px 20px; font-size:1rem; font-weight:600; cursor:pointer; text-decoration:none; }
+  .btn.secondary { background:#e8edf1; color:var(--ink); }
+  .bar { display:flex; justify-content:space-between; font-size:.9rem; color:var(--muted); margin-bottom:10px; }
+  .q { font-size:1.08rem; font-weight:600; margin-bottom:14px; }
+  .opt { display:block; width:100%; text-align:left; background:#fff; border:1px solid var(--line); border-radius:8px; padding:11px 14px; margin:8px 0; font-size:1rem; cursor:pointer; }
+  .opt:hover:not(:disabled) { border-color:var(--accent); }
+  .opt.correct { border-color:var(--good); background:#eaf6ef; }
+  .opt.wrong { border-color:var(--bad); background:#fbecea; }
+  .opt:disabled { cursor:default; }
+  .explain { margin-top:14px; padding:12px 14px; background:#f3f6f9; border-left:4px solid var(--accent); border-radius:4px; font-size:.95rem; }
+  .explain .cite { font-weight:700; }
+  .explain blockquote { margin:8px 0; padding-left:10px; border-left:2px solid var(--line); color:var(--muted); font-style:italic; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; margin-top:14px; }
+  input[type=email] { flex:1; min-width:220px; padding:12px; border:1px solid var(--line); border-radius:8px; font-size:1rem; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  td, th { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .hidden { display:none; }
+  .score { font-size:2rem; font-weight:700; }
+  footer { margin-top:36px; font-size:.82rem; color:var(--muted); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- Intro -->
+  <section id="intro">
+    <h1>Florida contractor exam: Chapter 489 lookup drill</h1>
+    <p><strong>20 timed questions on Florida Statutes Chapter 489, Part I.</strong> This is the licensing law you're allowed to bring into the open-book Business and Finance exam. Every answer shows the exact section and the statute's own wording, so you learn where to find things as well as what the answer is.</p>
+    <p class="muted">Checked against the 2026 Florida Statutes on 11 Dec 2026. Free, no sign-up. Not affiliated with DBPR or the CILB.</p>
+    <div class="card">
+      <p><strong>How to use it:</strong> keep your copy of Chapter 489 open, the way you will in the exam. Try to find each answer in the book before you pick. The timer shows how long each lookup took you.</p>
+      <button class="btn" id="startBtn">Start the drill</button>
+    </div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz" class="hidden">
+    <div class="card">
+      <div class="bar"><span id="progress"></span><span id="timer">0:00</span></div>
+      <div class="q" id="question"></div>
+      <div id="options"></div>
+      <div id="explain" class="explain hidden"></div>
+      <div class="row"><button class="btn hidden" id="nextBtn">Next question</button></div>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section id="results" class="hidden">
+    <div class="card">
+      <div class="score" id="scoreLine"></div>
+      <p id="timeLine" class="muted"></p>
+      <p id="verdict"></p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Get the full Business and Finance trainer free</h2>
+      <p>This is 20 questions from one chapter. The full trainer covers every approved reference for the Business and Finance exam: Chapters 455, 489 and 713, the Contractors Manual and the Builder's Guide to Accounting, with timed lookups for each book. Leave your email and you'll get it when it launches. Nothing else.</p>
+      <form id="emailForm" class="row">
+        <input type="email" id="email" placeholder="you@email.com" required aria-label="Email address">
+        <button class="btn" type="submit">Send it to me</button>
+      </form>
+      <p id="emailMsg" class="muted"></p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Don't have the approved book set yet?</h2>
+      <p>The exam is open book, but only the current approved editions are allowed into the test centre. Pre-tabbed and highlighted sets save hours of setup. Check the edition against DBPR's current reference list before you buy.</p>
+      <a class="btn secondary" id="affiliateLink" href="https://contractorbookwarehouse.com/" target="_blank" rel="sponsored noopener">See the Business and Finance book set</a>
+      <p class="muted" style="margin-top:10px">Affiliate link: I may earn a small commission at no extra cost to you.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Your lookups, slowest first</h2>
+      <table id="reviewTable"><thead><tr><th>Section</th><th>Result</th><th>Time</th></tr></thead><tbody></tbody></table>
+      <div class="row"><button class="btn secondary" id="retryBtn">Retry the drill</button></div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0">Spot an error?</h2>
+      <p>Accuracy is the whole point of this drill. If an answer looks wrong, reply to the welcome email or <a id="feedbackLink" href="#" target="_blank" rel="noopener">tell me here</a>. Every correction gets logged and fixed.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Source: 2026 Florida Statutes, Chapter 489 Part I, published by the Florida Legislature at leg.state.fl.us. Statute wording is quoted from the official text. This is study material, not legal advice. Exam format and approved references are set by DBPR and the Construction Industry Licensing Board. Confirm current requirements with them.</p>
+  </footer>
+</div>
+
+<script>
+// ---- Config: fill these in before launch ----
+const CONFIG = {
+  // Google Apps Script web app URL that appends rows to a Sheet (see LAUNCH.md). Leave blank to disable.
+  eventEndpoint: "",
+};
+
+const BASE = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0400-0499/0489/Sections/";
+const url = (s) => BASE + "0489." + s + ".html";
+
+// Every answer below was checked against the official 2026 text on 11 Dec 2026.
+const QUESTIONS = [
+  { q: "A contractor receives an initial payment of more than 10% of the contract price for residential work. Within how many days after payment must they apply for the necessary permits?",
+    opts: ["15 days", "30 days", "60 days", "90 days"], a: 1, cite: "489.126(2)(a)1.", sec: "126",
+    quote: "Apply for permits necessary to do work within 30 days after the date payment is made" },
+  { q: "Under the same rule, once all necessary permits are issued, the contractor must start the work within how many days?",
+    opts: ["30 days", "45 days", "60 days", "90 days"], a: 3, cite: "489.126(2)(a)2.", sec: "126",
+    quote: "Start the work within 90 days after the date all necessary permits for work, if any, are issued" },
+  { q: "How must the contractee send a written demand to apply for permits, start work, or refund the payment?",
+    opts: ["Email with read receipt", "Regular first-class mail", "Certified mail, return receipt requested", "Hand delivery with a witness"], a: 2, cite: "489.126(2)(b)1.", sec: "126",
+    quote: "sent via certified mail, return receipt requested" },
+  { q: "Intent to deprive the owner may be inferred if the contractor fails to refund money owed within how many days of receiving a written demand?",
+    opts: ["10 days", "14 days", "30 days", "60 days"], a: 2, cite: "489.126(4)(b)", sec: "126",
+    quote: "if the contractor fails to refund any portion of the money owed within 30 days after receiving a written demand" },
+  { q: "A violation of s. 489.126(2) where the total money received is $1,000 or more but less than $20,000 is a:",
+    opts: ["Misdemeanor of the first degree", "Felony of the third degree", "Felony of the second degree", "Felony of the first degree"], a: 1, cite: "489.126(5)(b)", sec: "126",
+    quote: "A felony of the third degree ... if the total money received is $1,000 or more, but less than $20,000" },
+  { q: "A contractor holding money in excess of the value of work performed on residential property may not fail to perform any work for any period of how many days (unless the contract specifies otherwise)?",
+    opts: ["30 days", "60 days", "90 days", "120 days"], a: 2, cite: "489.126(3)(a)", sec: "126",
+    quote: "may not fail or refuse to perform any work for any 90-day period" },
+  { q: "Contracts entered into by an unlicensed contractor are unenforceable by that contractor if entered into on or after:",
+    opts: ["January 1, 1988", "October 1, 1990", "July 1, 1993", "October 1, 2003"], a: 1, cite: "489.128(1)", sec: "128",
+    quote: "contracts entered into on or after October 1, 1990, by an unlicensed contractor shall be unenforceable in law or in equity by the unlicensed contractor" },
+  { q: "Is a contractor considered unlicensed under s. 489.128 solely for failing to have a business tax receipt issued under chapter 205?",
+    opts: ["Yes, always", "Yes, if the work exceeds $2,500", "No", "Only for commercial work"], a: 2, cite: "489.128(1)(b)", sec: "128",
+    quote: "an individual or business organization may not be considered unlicensed for failing to have a business tax receipt issued under the authority of chapter 205" },
+  { q: "If a contract is unenforceable because the contractor was unlicensed, what lien or bond claim exists in favor of the unlicensed contractor?",
+    opts: ["A lien for materials only", "A bond claim only", "A lien up to 50% of the contract price", "None"], a: 3, cite: "489.128(2)", sec: "128",
+    quote: "no lien or bond claim shall exist in favor of the unlicensed contractor" },
+  { q: "A secondary qualifying agent is responsible for which of the following?",
+    opts: ["Financial matters of the business organization", "Supervision of field work at sites where their license was used to obtain the permit", "All operations of the business organization", "Board approval of joint agreements"], a: 1, cite: "489.1195(2)(e)", sec: "1195",
+    quote: "The supervision of field work at sites where his or her license was used to obtain the building permit ... A secondary qualifying agent is not responsible for supervision of financial matters." },
+  { q: "A sole primary qualifying agent gives the board notice of termination and no new primary qualifying agent is designated. Their status ceases after how many days?",
+    opts: ["30 days", "45 days", "60 days", "90 days"], a: 2, cite: "489.1195(3)(b)", sec: "1195",
+    quote: "60 days after satisfactory notice of termination has been provided to the board, whichever first occurs" },
+  { q: "Where the board approves a financially responsible officer, who is responsible for all financial aspects of the business organization?",
+    opts: ["The primary qualifying agent", "The secondary qualifying agent", "The financially responsible officer", "The board"], a: 2, cite: "489.1195(1)(b)", sec: "1195",
+    quote: "A financially responsible officer shall be responsible for all financial aspects of the business organization" },
+  { q: "Registered and certified contractors must keep complete financial and business records for the immediately preceding:",
+    opts: ["2 years", "3 years", "5 years", "7 years"], a: 1, cite: "489.124(1)", sec: "124",
+    quote: "shall maintain complete financial and business records for the immediately preceding 3 years" },
+  { q: "Unless another statute requires otherwise, what counts as adequate notice for official communications from the board to a licensee?",
+    opts: ["Certified mail only", "Personal service only", "Regular mail to the address of record", "Email to the address on file"], a: 2, cite: "489.124(3)", sec: "124",
+    quote: "service by regular mail to a certificateholder's or registrant's address of record shall constitute adequate and sufficient notice" },
+  { q: "A residential construction contract must include the Homeowners' Construction Recovery Fund statement, except where the value of all labor and materials does not exceed:",
+    opts: ["$1,000", "$2,500", "$5,000", "$10,000"], a: 1, cite: "489.1425(1)", sec: "1425",
+    quote: "except where the value of all labor and materials does not exceed $2,500" },
+  { q: "For a first violation of the recovery fund notice requirement, the board may fine the contractor up to:",
+    opts: ["$250", "$500", "$1,000", "$5,000"], a: 1, cite: "489.1425(2)(a)", sec: "1425",
+    quote: "Upon finding a first violation of subsection (1), the board may fine the contractor up to $500" },
+  { q: "If a business organization's only qualifying agent leaves, how many days does the organization have to employ another qualifying agent?",
+    opts: ["30 days", "45 days", "60 days", "90 days"], a: 2, cite: "489.119(3)(a)", sec: "119",
+    quote: "shall have 60 days from the termination of the qualifying agent's affiliation with the business organization in which to employ another qualifying agent" },
+  { q: "Which of the following does NOT count as an \"advertisement\" that must show the contractor's license number?",
+    opts: ["A bid", "A business proposal", "Promotional novelties such as pencils or clothing", "A radio advertisement"], a: 2, cite: "489.119(5)(d)", sec: "119",
+    quote: "the term \"advertisement\" does not include business stationery or any promotional novelties such as balloons, pencils, trinkets, or articles of clothing" },
+  { q: "Certificate holders must renew every 2 years. How many classroom hours of continuing education are required each biennium?",
+    opts: ["8 hours", "12 hours", "14 hours", "20 hours"], a: 2, cite: "489.115(4)(b)1.", sec: "115",
+    quote: "at least 14 classroom hours of at least 50 minutes each of continuing education courses during each biennium" },
+  { q: "Board guidelines on financial stability may set minimum net worth, cash and bonding for Division I certificate holders of no more than:",
+    opts: ["$10,000", "$20,000", "$50,000", "$100,000"], a: 1, cite: "489.115(7)", sec: "115",
+    quote: "minimum requirements for net worth, cash, and bonding for Division I certificateholders of no more than $20,000 and for Division II certificateholders of no more than $10,000" }
+];
+
+// ---- State ----
+let order = [], idx = 0, results = [], qStart = 0, drillStart = 0, tick = null;
+const $ = (id) => document.getElementById(id);
+
+function track(event, data = {}) {
+  // GoatCounter custom event, if the script is installed (see LAUNCH.md)
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({ path: "event-" + event, title: event, event: true });
+  }
+  if (CONFIG.eventEndpoint) {
+    fetch(CONFIG.eventEndpoint, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain" },
+      body: JSON.stringify({ event, ts: new Date().toISOString(), ...data }),
+    }).catch(() => {});
+  }
+}
+
+function shuffle(a) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+function fmt(ms) { const s = Math.round(ms / 1000); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c])); }
+
+function start() {
+  order = shuffle(QUESTIONS.map((_, i) => i));
+  idx = 0; results = []; drillStart = Date.now();
+  $("intro").classList.add("hidden"); $("results").classList.add("hidden"); $("quiz").classList.remove("hidden");
+  clearInterval(tick); tick = setInterval(() => { $("timer").textContent = fmt(Date.now() - qStart); }, 500);
+  track("drill_start");
+  show();
+}
+
+function show() {
+  const item = QUESTIONS[order[idx]];
+  qStart = Date.now();
+  $("progress").textContent = "Question " + (idx + 1) + " of " + QUESTIONS.length;
+  $("question").textContent = item.q;
+  $("explain").classList.add("hidden"); $("nextBtn").classList.add("hidden");
+  const box = $("options"); box.innerHTML = "";
+  // Shuffle option display order, keep track of the original index
+  shuffle(item.opts.map((_, i) => i)).forEach((oi) => {
+    const b = document.createElement("button");
+    b.className = "opt"; b.textContent = item.opts[oi]; b.dataset.oi = oi;
+    b.onclick = () => answer(oi);
+    box.appendChild(b);
+  });
+}
+
+function answer(oi) {
+  const item = QUESTIONS[order[idx]];
+  const ms = Date.now() - qStart;
+  const ok = oi === item.a;
+  results.push({ i: order[idx], ok, ms });
+  document.querySelectorAll(".opt").forEach((b) => {
+    b.disabled = true;
+    const v = Number(b.dataset.oi);
+    if (v === item.a) b.classList.add("correct");
+    else if (v === oi) b.classList.add("wrong");
+  });
+  $("explain").innerHTML =
+    (ok ? "Correct. " : "Not quite. ") + "Find it at <span class=\"cite\">F.S. " + esc(item.cite) + "</span> " +
+    "(<a href=\"" + url(item.sec) + "\" target=\"_blank\" rel=\"noopener\">official text</a>)" +
+    "<blockquote>" + esc(item.quote) + "</blockquote>" +
+    "<span class=\"muted\">Lookup time: " + fmt(ms) + "</span>";
+  $("explain").classList.remove("hidden");
+  $("nextBtn").textContent = idx + 1 < QUESTIONS.length ? "Next question" : "See my results";
+  $("nextBtn").classList.remove("hidden");
+}
+
+function next() {
+  idx++;
+  if (idx < QUESTIONS.length) show(); else finish();
+}
+
+function finish() {
+  clearInterval(tick);
+  const correct = results.filter((r) => r.ok).length;
+  const total = Date.now() - drillStart;
+  const pct = Math.round((correct / QUESTIONS.length) * 100);
+  $("quiz").classList.add("hidden"); $("results").classList.remove("hidden");
+  $("scoreLine").textContent = correct + " / " + QUESTIONS.length + " (" + pct + "%)";
+  $("timeLine").textContent = "Total time " + fmt(total) + ", average " + fmt(total / QUESTIONS.length) + " per lookup.";
+  $("verdict").textContent = pct >= 70
+    ? "That's at the 70% pass mark used on the Business and Finance exam. Now work on speed: the real exam gives you about 3 minutes per question across several books."
+    : "Below the 70% pass mark used on the Business and Finance exam. Review the slow and missed sections below, then retry.";
+  const rows = results.slice().sort((a, b) => b.ms - a.ms).map((r) => {
+    const it = QUESTIONS[r.i];
+    return "<tr><td><a href=\"" + url(it.sec) + "\" target=\"_blank\" rel=\"noopener\">" + esc(it.cite) + "</a></td><td>" + (r.ok ? "✓" : "✗") + "</td><td>" + fmt(r.ms) + "</td></tr>";
+  }).join("");
+  document.querySelector("#reviewTable tbody").innerHTML = rows;
+  track("drill_finish", { score: correct, total_ms: total });
+  window.scrollTo(0, 0);
+}
+
+$("startBtn").onclick = start;
+$("nextBtn").onclick = next;
+$("retryBtn").onclick = start;
+$("affiliateLink").onclick = () => track("affiliate_click");
+$("feedbackLink").onclick = () => track("feedback_click");
+$("emailForm").onsubmit = (e) => {
+  e.preventDefault();
+  const email = $("email").value.trim();
+  if (!email) return;
+  const score = results.filter((r) => r.ok).length;
+  track("email_submit", { email, score });
+  $("emailMsg").textContent = "Thanks. You're on the list, and you'll hear from me once, when the full trainer is ready.";
+  $("emailForm").reset();
+};
+</script>
+<!-- GoatCounter (free, cookie-free analytics). Replace YOURCODE after signing up, see LAUNCH.md -->
+<!-- GoatCounter not configured -->
+</body>
+</html>
